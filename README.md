@@ -18,19 +18,10 @@
 
 ## Скриншоты
 
-Добавьте сюда реальные снимки экрана приложения, чтобы посетители репозитория сразу увидели интерфейс. Рекомендуемые файлы:
 
-- `screenshots/main-window.png` — главное окно и исходные данные;
-- `screenshots/results.png` — вкладка результатов;
-- `screenshots/charts.png` — вкладка графиков.
-
-После добавления изображений можно раскомментировать строки ниже:
-
-<!--
-![Главное окно](screenshots/main-window.png)
-![Результаты расчёта](screenshots/results.png)
-![Графики](screenshots/charts.png)
--->
+![Главное окно](screenshots/01-inputs.png)
+![Результаты расчёта](screenshots/02-results.png)
+![Графики](screenshots/03-charts.png)
 
 ## Математическая модель
 
